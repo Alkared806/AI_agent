@@ -1,0 +1,6 @@
+python-telegram-bot==21.11.1
+mediapipe==0.10.21
+opencv-python==4.8.1.78
+numpy==1.26.4
+SQLAlchemy==2.0.43
+APScheduler==3.11.0
